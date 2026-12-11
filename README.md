@@ -1,4 +1,4 @@
-# Kebun Sawit — Game Automasi Perkebunan Sawit 3D
+# Kebun Sawit - Game Automasi Perkebunan Sawit 3D
 
 Game pemrograman dan automasi perkebunan kelapa sawit 3D bergaya *cozy* yang terinspirasi dari *The Farmer Was Replaced*. Kamu memprogram drone agronomi menggunakan skrip bergaya Python untuk membajak lahan, menanam, menyiram, dan memanen perkebunan sawit yang berkembang bertahap dari **1x1 petak** hingga maksimal **10x10 (100 petak)**.
 
@@ -55,19 +55,6 @@ Pastikan sudah menginstal **Node.js** (disarankan versi **18+** atau **20+**) da
 | `npm run build` | Membuild proyek ke folder `dist/` untuk produksi |
 | `npm run preview` | Menjalankan preview hasil build produksi |
 | `npm run lint` | Mengecek tipe TypeScript (`tsc --noEmit`) |
-
----
-
-## Cara Cepat Online / Preview di Web (Gratis)
-
-Kalau temanmu ingin langsung main lewat browser tanpa install apa-apa:
-
-1. Login ke **[Vercel](https://vercel.com)** atau **[Netlify](https://netlify.com)** menggunakan akun GitHub.
-2. Import repositori ini.
-3. Gunakan pengaturan build Vite standar:
-   - **Build Command**: `npm run build`
-   - **Output Directory**: `dist`
-4. Klik **Deploy** untuk mendapatkan link publik yang bisa langsung dibuka di browser.
 
 ---
 
